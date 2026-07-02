@@ -1,5 +1,5 @@
 # Ecommerce-Sales-Dashboard-PowerBI
-# Ecommerce Sales Dashboard - Power BI
+
 
 ## Overview
 This project is an interactive Power BI dashboard built to analyze e-commerce sales data. It provides insights into sales performance, profit, customer behavior, product categories, and regional trends using interactive visualizations.
